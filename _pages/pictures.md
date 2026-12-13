@@ -9,6 +9,10 @@ permalink: /pictures/
 
 <div class="row">
 <div class="col-sm-3">
+  <h4 class="badge badge-info">12/09/2026 Dr. Chang</h4>
+  <img src="{{ site.url }}{{ site.baseurl }}/images/album/2026-Randy-Defense.png" style="width: 100%;">
+</div>
+<div class="col-sm-3">
   <h4 class="badge badge-info">05/29/2026 Dr. Jiang</h4>
   <img src="{{ site.url }}{{ site.baseurl }}/images/album/2026-SJ-Defense.png" style="width: 100%;">
 </div>
