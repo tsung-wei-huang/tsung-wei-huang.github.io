@@ -928,10 +928,16 @@ Parallelism</a>,"
 
 ### Thesis
 <ol>
+  <li>Che Chang,  
+  "<a href="{{ site.url }}{{ site.baseurl }}/papers/che-chang-phd-thesis.pdf">Accelerating k-shortest Path Algorithms using Heterogeneous Parallelism</a>," 
+  PhD Dissertation, University of Wisconsin at Madison (UW-Madison), Dec 2026 <br>
+  <a href="" class="badge badge-primary">UW-Madison ProQuest</a>
+  </li>
+
   <li>Wan-Luan Lee,  
   "<a href="{{ site.url }}{{ site.baseurl }}/papers/wan-luan-phd-thesis.pdf">GPU-Accelerated Graph Partitioning Algorithms in VLSI Design</a>," 
   PhD Dissertation, University of Wisconsin at Madison (UW-Madison), Dec 2025 <br>
-  <a href="" class="badge badge-primary">UW-Madison ProQuest</a>
+  <a href="https://ezproxy.library.wisc.edu/login?url=https://www.proquest.com/dissertations-theses/gpu-accelerated-graph-partitioning-algorithms/docview/3285433464/se-2?accountid=465" class="badge badge-primary">UW-Madison ProQuest</a>
   </li>
 
   <li>Jie Tong,  
